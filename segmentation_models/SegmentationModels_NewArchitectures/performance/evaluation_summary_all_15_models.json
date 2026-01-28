@@ -1,0 +1,52 @@
+{
+  "evaluation_date": "2025-11-20 11:40:07",
+  "total_models": 30,
+  "baseline_models": 12,
+  "new_models": 3,
+  "devices_tested": [
+    "cuda",
+    "cpu"
+  ],
+  "cuda": {
+    "best_accuracy": {
+      "model": "UPerNet_resnet34",
+      "iou": 0.9113411279219501,
+      "latency_ms": 0.5882149789999176,
+      "category": "new"
+    },
+    "fastest": {
+      "model": "SegFormer_mit_b0",
+      "latency_ms": 0.2935405394000782,
+      "iou": 0.9045541036241459,
+      "category": "new"
+    },
+    "best_balance": {
+      "model": "SegFormer_mit_b0",
+      "iou": 0.9045541036241459,
+      "latency_ms": 0.2935405394000782,
+      "balance_score": 30.815304266757266,
+      "category": "new"
+    }
+  },
+  "cpu": {
+    "best_accuracy": {
+      "model": "UPerNet_resnet34",
+      "iou": 0.9113411279219501,
+      "latency_ms": 24.19449252780014,
+      "category": "new"
+    },
+    "fastest": {
+      "model": "PSPNet_mobilenet_v2",
+      "latency_ms": 2.252619607999918,
+      "iou": 0.866406391251762,
+      "category": "baseline"
+    },
+    "best_balance": {
+      "model": "PSPNet_mobilenet_v2",
+      "iou": 0.866406391251762,
+      "latency_ms": 2.252619607999918,
+      "balance_score": 3.846217036266664,
+      "category": "baseline"
+    }
+  }
+}

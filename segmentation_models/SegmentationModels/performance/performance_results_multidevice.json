@@ -1,0 +1,198 @@
+{
+  "cuda": {
+    "UnetPlusPlus_mobilenet_v2": {
+      "arch": "UnetPlusPlus",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9082755626372572,
+      "latency_ms": 0.9271854509999002,
+      "fps": 1078.532885650411,
+      "device": "cuda"
+    },
+    "UnetPlusPlus_efficientnet-b0": {
+      "arch": "UnetPlusPlus",
+      "encoder": "efficientnet-b0",
+      "iou": 0.9073982109438699,
+      "latency_ms": 1.6076631250000444,
+      "fps": 622.0208602470573,
+      "device": "cuda"
+    },
+    "DeepLabV3Plus_mobilenet_v2": {
+      "arch": "DeepLabV3Plus",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9027047803941762,
+      "latency_ms": 0.7121666040001172,
+      "fps": 1404.165815110077,
+      "device": "cuda"
+    },
+    "DeepLabV3Plus_efficientnet-b0": {
+      "arch": "DeepLabV3Plus",
+      "encoder": "efficientnet-b0",
+      "iou": 0.9019558677133525,
+      "latency_ms": 1.3059158020000154,
+      "fps": 765.7461518334459,
+      "device": "cuda"
+    },
+    "PAN_mobilenet_v2": {
+      "arch": "PAN",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9003645462809868,
+      "latency_ms": 0.8399651379998546,
+      "fps": 1190.5256001233863,
+      "device": "cuda"
+    },
+    "PAN_efficientnet-b0": {
+      "arch": "PAN",
+      "encoder": "efficientnet-b0",
+      "iou": 0.8949687790195897,
+      "latency_ms": 1.4305516210002338,
+      "fps": 699.0310488067571,
+      "device": "cuda"
+    },
+    "PSPNet_mobilenet_v2": {
+      "arch": "PSPNet",
+      "encoder": "mobilenet_v2",
+      "iou": 0.866406391251762,
+      "latency_ms": 0.31061020500015957,
+      "fps": 3219.4692379778257,
+      "device": "cuda"
+    },
+    "PSPNet_efficientnet-b0": {
+      "arch": "PSPNet",
+      "encoder": "efficientnet-b0",
+      "iou": 0.8577883569699414,
+      "latency_ms": 0.4825535410000157,
+      "fps": 2072.308904681662,
+      "device": "cuda"
+    },
+    "MANet_mobilenet_v2": {
+      "arch": "MANet",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9062068304925595,
+      "latency_ms": 1.0373014930000295,
+      "fps": 964.0398734102387,
+      "device": "cuda"
+    },
+    "MANet_efficientnet-b0": {
+      "arch": "MANet",
+      "encoder": "efficientnet-b0",
+      "iou": 0.9035571285013883,
+      "latency_ms": 1.68139689800023,
+      "fps": 594.7435737447537,
+      "device": "cuda"
+    },
+    "Linknet_mobilenet_v2": {
+      "arch": "Linknet",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9015140122962448,
+      "latency_ms": 0.7684102840003675,
+      "fps": 1301.388100630264,
+      "device": "cuda"
+    },
+    "Linknet_efficientnet-b0": {
+      "arch": "Linknet",
+      "encoder": "efficientnet-b0",
+      "iou": 0.897998367278081,
+      "latency_ms": 1.3651890650002656,
+      "fps": 732.4992747431693,
+      "device": "cuda"
+    }
+  },
+  "cpu": {
+    "UnetPlusPlus_mobilenet_v2": {
+      "arch": "UnetPlusPlus",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9082755626372572,
+      "latency_ms": 11.862924962999672,
+      "fps": 84.2962425471786,
+      "device": "cpu"
+    },
+    "UnetPlusPlus_efficientnet-b0": {
+      "arch": "UnetPlusPlus",
+      "encoder": "efficientnet-b0",
+      "iou": 0.9073982109438699,
+      "latency_ms": 14.68045926800005,
+      "fps": 68.11775992456619,
+      "device": "cpu"
+    },
+    "DeepLabV3Plus_mobilenet_v2": {
+      "arch": "DeepLabV3Plus",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9027047803941762,
+      "latency_ms": 7.036831234000091,
+      "fps": 142.1094192465874,
+      "device": "cpu"
+    },
+    "DeepLabV3Plus_efficientnet-b0": {
+      "arch": "DeepLabV3Plus",
+      "encoder": "efficientnet-b0",
+      "iou": 0.9019558677133525,
+      "latency_ms": 8.362891546000924,
+      "fps": 119.57586613426705,
+      "device": "cpu"
+    },
+    "PAN_mobilenet_v2": {
+      "arch": "PAN",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9003645462809868,
+      "latency_ms": 4.858832266000718,
+      "fps": 205.81076794879675,
+      "device": "cpu"
+    },
+    "PAN_efficientnet-b0": {
+      "arch": "PAN",
+      "encoder": "efficientnet-b0",
+      "iou": 0.8949687790195897,
+      "latency_ms": 7.515399541999842,
+      "fps": 133.06012466955295,
+      "device": "cpu"
+    },
+    "PSPNet_mobilenet_v2": {
+      "arch": "PSPNet",
+      "encoder": "mobilenet_v2",
+      "iou": 0.866406391251762,
+      "latency_ms": 2.252619607999918,
+      "fps": 443.92759276737877,
+      "device": "cpu"
+    },
+    "PSPNet_efficientnet-b0": {
+      "arch": "PSPNet",
+      "encoder": "efficientnet-b0",
+      "iou": 0.8577883569699414,
+      "latency_ms": 3.809587371998873,
+      "fps": 262.4956202212799,
+      "device": "cpu"
+    },
+    "MANet_mobilenet_v2": {
+      "arch": "MANet",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9062068304925595,
+      "latency_ms": 12.78342622400055,
+      "fps": 78.22628945302051,
+      "device": "cpu"
+    },
+    "MANet_efficientnet-b0": {
+      "arch": "MANet",
+      "encoder": "efficientnet-b0",
+      "iou": 0.9035571285013883,
+      "latency_ms": 10.650228137000909,
+      "fps": 93.89470226706325,
+      "device": "cpu"
+    },
+    "Linknet_mobilenet_v2": {
+      "arch": "Linknet",
+      "encoder": "mobilenet_v2",
+      "iou": 0.9015140122962448,
+      "latency_ms": 4.315424776998611,
+      "fps": 231.7268986659298,
+      "device": "cpu"
+    },
+    "Linknet_efficientnet-b0": {
+      "arch": "Linknet",
+      "encoder": "efficientnet-b0",
+      "iou": 0.897998367278081,
+      "latency_ms": 7.909472348000008,
+      "fps": 126.43068412178725,
+      "device": "cpu"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+================================================================================
+GRID SEARCH RESULTS - VINE TRUNK SEGMENTATION
+================================================================================
+
+Rank   Model              Encoder            IoU        Time (min)  
+--------------------------------------------------------------------------------
+1      UnetPlusPlus       mobilenet_v2       0.9083     88.4        
+2      UnetPlusPlus       efficientnet-b0    0.9074     109.1       
+3      MANet              mobilenet_v2       0.9062     85.0        
+4      MANet              efficientnet-b0    0.9036     90.9        
+5      DeepLabV3Plus      mobilenet_v2       0.9027     72.2        
+6      DeepLabV3Plus      efficientnet-b0    0.9020     85.8        
+7      Linknet            mobilenet_v2       0.9015     69.1        
+8      PAN                mobilenet_v2       0.9004     66.0        
+9      Linknet            efficientnet-b0    0.8980     84.3        
+10     PAN                efficientnet-b0    0.8950     80.8        
+11     PSPNet             mobilenet_v2       0.8664     62.0        
+12     PSPNet             efficientnet-b0    0.8578     70.5        
+
+================================================================================
+Abgeschlossene Trainings: 12/12
+Beste Kombination: UnetPlusPlus + mobilenet_v2
+Beste IoU: 0.9083

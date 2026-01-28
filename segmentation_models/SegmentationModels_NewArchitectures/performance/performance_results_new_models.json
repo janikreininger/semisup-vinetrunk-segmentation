@@ -1,0 +1,54 @@
+{
+  "cuda": {
+    "SegFormer_mit_b0": {
+      "arch": "SegFormer",
+      "encoder": "mit_b0",
+      "iou": 0.9045541036241459,
+      "latency_ms": 0.2935405394000782,
+      "fps": 3406.684480595915,
+      "device": "cuda"
+    },
+    "UPerNet_resnet34": {
+      "arch": "UPerNet",
+      "encoder": "resnet34",
+      "iou": 0.9113411279219501,
+      "latency_ms": 0.5882149789999176,
+      "fps": 1700.058712717923,
+      "device": "cuda"
+    },
+    "MobileOne_S0_mobileone_s0": {
+      "arch": "MobileOne_S0",
+      "encoder": "mobileone_s0",
+      "iou": 0.906985471552273,
+      "latency_ms": 0.6788001059000408,
+      "fps": 1473.1877489530896,
+      "device": "cuda"
+    }
+  },
+  "cpu": {
+    "SegFormer_mit_b0": {
+      "arch": "SegFormer",
+      "encoder": "mit_b0",
+      "iou": 0.9045541036241459,
+      "latency_ms": 4.563905769399934,
+      "fps": 219.11057119206927,
+      "device": "cpu"
+    },
+    "UPerNet_resnet34": {
+      "arch": "UPerNet",
+      "encoder": "resnet34",
+      "iou": 0.9113411279219501,
+      "latency_ms": 24.19449252780014,
+      "fps": 41.3317203843384,
+      "device": "cpu"
+    },
+    "MobileOne_S0_mobileone_s0": {
+      "arch": "MobileOne_S0",
+      "encoder": "mobileone_s0",
+      "iou": 0.906985471552273,
+      "latency_ms": 15.586166105200117,
+      "fps": 64.1594599499593,
+      "device": "cpu"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": "UPerNet",
+  "encoder": "resnet34",
+  "validation_loss": 0.026853465545456513,
+  "validation_iou": 0.9088660102731911
+}

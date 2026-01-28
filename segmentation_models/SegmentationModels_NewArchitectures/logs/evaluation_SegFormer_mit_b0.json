@@ -1,0 +1,6 @@
+{
+  "model": "SegFormer",
+  "encoder": "mit_b0",
+  "validation_loss": 0.027424425180163164,
+  "validation_iou": 0.901618834519876
+}

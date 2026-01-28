@@ -1,0 +1,17 @@
+{
+  "best_accuracy": {
+    "model": "UnetPlusPlus_mobilenet_v2",
+    "iou": 0.9082755626372572,
+    "latency_ms": 0.8786225879999847
+  },
+  "fastest": {
+    "model": "PSPNet_mobilenet_v2",
+    "latency_ms": 0.3015740590002451,
+    "iou": 0.866406391251762
+  },
+  "best_balance": {
+    "model": "PSPNet_mobilenet_v2",
+    "iou": 0.866406391251762,
+    "latency_ms": 0.3015740590002451
+  }
+}

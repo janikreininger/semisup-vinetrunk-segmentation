@@ -1,0 +1,86 @@
+{
+  "UnetPlusPlus_mobilenet_v2": {
+    "arch": "UnetPlusPlus",
+    "encoder": "mobilenet_v2",
+    "iou": 0.9082755626372572,
+    "latency_ms": 0.8786225879999847,
+    "fps": 1138.1451076466262
+  },
+  "UnetPlusPlus_efficientnet-b0": {
+    "arch": "UnetPlusPlus",
+    "encoder": "efficientnet-b0",
+    "iou": 0.9073982109438699,
+    "latency_ms": 1.481915574000368,
+    "fps": 674.8022745321061
+  },
+  "DeepLabV3Plus_mobilenet_v2": {
+    "arch": "DeepLabV3Plus",
+    "encoder": "mobilenet_v2",
+    "iou": 0.9027047803941762,
+    "latency_ms": 0.7305141899995533,
+    "fps": 1368.8988026373745
+  },
+  "DeepLabV3Plus_efficientnet-b0": {
+    "arch": "DeepLabV3Plus",
+    "encoder": "efficientnet-b0",
+    "iou": 0.9019558677133525,
+    "latency_ms": 1.2862235180000425,
+    "fps": 777.4698456415309
+  },
+  "PAN_mobilenet_v2": {
+    "arch": "PAN",
+    "encoder": "mobilenet_v2",
+    "iou": 0.9003645462809868,
+    "latency_ms": 0.8040297040004134,
+    "fps": 1243.7351443914886
+  },
+  "PAN_efficientnet-b0": {
+    "arch": "PAN",
+    "encoder": "efficientnet-b0",
+    "iou": 0.8949687790195897,
+    "latency_ms": 1.3758063850007147,
+    "fps": 726.8464595761275
+  },
+  "PSPNet_mobilenet_v2": {
+    "arch": "PSPNet",
+    "encoder": "mobilenet_v2",
+    "iou": 0.866406391251762,
+    "latency_ms": 0.3015740590002451,
+    "fps": 3315.9350751690063
+  },
+  "PSPNet_efficientnet-b0": {
+    "arch": "PSPNet",
+    "encoder": "efficientnet-b0",
+    "iou": 0.8577883569699414,
+    "latency_ms": 0.49336394900001324,
+    "fps": 2026.9012400011684
+  },
+  "MANet_mobilenet_v2": {
+    "arch": "MANet",
+    "encoder": "mobilenet_v2",
+    "iou": 0.9062068304925595,
+    "latency_ms": 0.9993205479996732,
+    "fps": 1000.6799139692332
+  },
+  "MANet_efficientnet-b0": {
+    "arch": "MANet",
+    "encoder": "efficientnet-b0",
+    "iou": 0.9035571285013883,
+    "latency_ms": 1.6090668279999816,
+    "fps": 621.4782273791375
+  },
+  "Linknet_mobilenet_v2": {
+    "arch": "Linknet",
+    "encoder": "mobilenet_v2",
+    "iou": 0.9015140122962448,
+    "latency_ms": 0.6993538070005343,
+    "fps": 1429.8914083114958
+  },
+  "Linknet_efficientnet-b0": {
+    "arch": "Linknet",
+    "encoder": "efficientnet-b0",
+    "iou": 0.897998367278081,
+    "latency_ms": 1.3135782009998138,
+    "fps": 761.2793811886207
+  }
+}

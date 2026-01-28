@@ -1,0 +1,6 @@
+{
+  "model": "MobileOne_S0",
+  "encoder": "mobileone_s0",
+  "validation_loss": 0.027059913830049916,
+  "validation_iou": 0.904256449606708
+}

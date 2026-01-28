@@ -1,0 +1,26 @@
+# Vine Trunk Segmentation - Requirements
+# Python >= 3.8
+
+# Deep Learning Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# YOLOv11
+ultralytics>=8.0.0
+
+# Segmentation Models
+segmentation-models-pytorch>=0.3.0
+timm>=0.9.0  
+
+# Computer Vision
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0

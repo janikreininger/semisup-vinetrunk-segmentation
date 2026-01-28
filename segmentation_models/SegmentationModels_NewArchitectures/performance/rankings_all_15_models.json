@@ -1,0 +1,246 @@
+{
+  "cuda": [
+    {
+      "rank": 1,
+      "model": "UPerNet_resnet34",
+      "iou": 0.9113411279219501,
+      "latency_ms": 0.5882149789999176,
+      "fps": 1700.058712717923,
+      "category": "new"
+    },
+    {
+      "rank": 2,
+      "model": "UnetPlusPlus_mobilenet_v2",
+      "iou": 0.9082755626372572,
+      "latency_ms": 0.9271854509999002,
+      "fps": 1078.532885650411,
+      "category": "baseline"
+    },
+    {
+      "rank": 3,
+      "model": "UnetPlusPlus_efficientnet-b0",
+      "iou": 0.9073982109438699,
+      "latency_ms": 1.6076631250000444,
+      "fps": 622.0208602470573,
+      "category": "baseline"
+    },
+    {
+      "rank": 4,
+      "model": "MobileOne_S0_mobileone_s0",
+      "iou": 0.906985471552273,
+      "latency_ms": 0.6788001059000408,
+      "fps": 1473.1877489530896,
+      "category": "new"
+    },
+    {
+      "rank": 5,
+      "model": "MANet_mobilenet_v2",
+      "iou": 0.9062068304925595,
+      "latency_ms": 1.0373014930000295,
+      "fps": 964.0398734102387,
+      "category": "baseline"
+    },
+    {
+      "rank": 6,
+      "model": "SegFormer_mit_b0",
+      "iou": 0.9045541036241459,
+      "latency_ms": 0.2935405394000782,
+      "fps": 3406.684480595915,
+      "category": "new"
+    },
+    {
+      "rank": 7,
+      "model": "MANet_efficientnet-b0",
+      "iou": 0.9035571285013883,
+      "latency_ms": 1.68139689800023,
+      "fps": 594.7435737447537,
+      "category": "baseline"
+    },
+    {
+      "rank": 8,
+      "model": "DeepLabV3Plus_mobilenet_v2",
+      "iou": 0.9027047803941762,
+      "latency_ms": 0.7121666040001172,
+      "fps": 1404.165815110077,
+      "category": "baseline"
+    },
+    {
+      "rank": 9,
+      "model": "DeepLabV3Plus_efficientnet-b0",
+      "iou": 0.9019558677133525,
+      "latency_ms": 1.3059158020000154,
+      "fps": 765.7461518334459,
+      "category": "baseline"
+    },
+    {
+      "rank": 10,
+      "model": "Linknet_mobilenet_v2",
+      "iou": 0.9015140122962448,
+      "latency_ms": 0.7684102840003675,
+      "fps": 1301.388100630264,
+      "category": "baseline"
+    },
+    {
+      "rank": 11,
+      "model": "PAN_mobilenet_v2",
+      "iou": 0.9003645462809868,
+      "latency_ms": 0.8399651379998546,
+      "fps": 1190.5256001233863,
+      "category": "baseline"
+    },
+    {
+      "rank": 12,
+      "model": "Linknet_efficientnet-b0",
+      "iou": 0.897998367278081,
+      "latency_ms": 1.3651890650002656,
+      "fps": 732.4992747431693,
+      "category": "baseline"
+    },
+    {
+      "rank": 13,
+      "model": "PAN_efficientnet-b0",
+      "iou": 0.8949687790195897,
+      "latency_ms": 1.4305516210002338,
+      "fps": 699.0310488067571,
+      "category": "baseline"
+    },
+    {
+      "rank": 14,
+      "model": "PSPNet_mobilenet_v2",
+      "iou": 0.866406391251762,
+      "latency_ms": 0.31061020500015957,
+      "fps": 3219.4692379778257,
+      "category": "baseline"
+    },
+    {
+      "rank": 15,
+      "model": "PSPNet_efficientnet-b0",
+      "iou": 0.8577883569699414,
+      "latency_ms": 0.4825535410000157,
+      "fps": 2072.308904681662,
+      "category": "baseline"
+    }
+  ],
+  "cpu": [
+    {
+      "rank": 1,
+      "model": "UPerNet_resnet34",
+      "iou": 0.9113411279219501,
+      "latency_ms": 24.19449252780014,
+      "fps": 41.3317203843384,
+      "category": "new"
+    },
+    {
+      "rank": 2,
+      "model": "UnetPlusPlus_mobilenet_v2",
+      "iou": 0.9082755626372572,
+      "latency_ms": 11.862924962999672,
+      "fps": 84.2962425471786,
+      "category": "baseline"
+    },
+    {
+      "rank": 3,
+      "model": "UnetPlusPlus_efficientnet-b0",
+      "iou": 0.9073982109438699,
+      "latency_ms": 14.68045926800005,
+      "fps": 68.11775992456619,
+      "category": "baseline"
+    },
+    {
+      "rank": 4,
+      "model": "MobileOne_S0_mobileone_s0",
+      "iou": 0.906985471552273,
+      "latency_ms": 15.586166105200117,
+      "fps": 64.1594599499593,
+      "category": "new"
+    },
+    {
+      "rank": 5,
+      "model": "MANet_mobilenet_v2",
+      "iou": 0.9062068304925595,
+      "latency_ms": 12.78342622400055,
+      "fps": 78.22628945302051,
+      "category": "baseline"
+    },
+    {
+      "rank": 6,
+      "model": "SegFormer_mit_b0",
+      "iou": 0.9045541036241459,
+      "latency_ms": 4.563905769399934,
+      "fps": 219.11057119206927,
+      "category": "new"
+    },
+    {
+      "rank": 7,
+      "model": "MANet_efficientnet-b0",
+      "iou": 0.9035571285013883,
+      "latency_ms": 10.650228137000909,
+      "fps": 93.89470226706325,
+      "category": "baseline"
+    },
+    {
+      "rank": 8,
+      "model": "DeepLabV3Plus_mobilenet_v2",
+      "iou": 0.9027047803941762,
+      "latency_ms": 7.036831234000091,
+      "fps": 142.1094192465874,
+      "category": "baseline"
+    },
+    {
+      "rank": 9,
+      "model": "DeepLabV3Plus_efficientnet-b0",
+      "iou": 0.9019558677133525,
+      "latency_ms": 8.362891546000924,
+      "fps": 119.57586613426705,
+      "category": "baseline"
+    },
+    {
+      "rank": 10,
+      "model": "Linknet_mobilenet_v2",
+      "iou": 0.9015140122962448,
+      "latency_ms": 4.315424776998611,
+      "fps": 231.7268986659298,
+      "category": "baseline"
+    },
+    {
+      "rank": 11,
+      "model": "PAN_mobilenet_v2",
+      "iou": 0.9003645462809868,
+      "latency_ms": 4.858832266000718,
+      "fps": 205.81076794879675,
+      "category": "baseline"
+    },
+    {
+      "rank": 12,
+      "model": "Linknet_efficientnet-b0",
+      "iou": 0.897998367278081,
+      "latency_ms": 7.909472348000008,
+      "fps": 126.43068412178725,
+      "category": "baseline"
+    },
+    {
+      "rank": 13,
+      "model": "PAN_efficientnet-b0",
+      "iou": 0.8949687790195897,
+      "latency_ms": 7.515399541999842,
+      "fps": 133.06012466955295,
+      "category": "baseline"
+    },
+    {
+      "rank": 14,
+      "model": "PSPNet_mobilenet_v2",
+      "iou": 0.866406391251762,
+      "latency_ms": 2.252619607999918,
+      "fps": 443.92759276737877,
+      "category": "baseline"
+    },
+    {
+      "rank": 15,
+      "model": "PSPNet_efficientnet-b0",
+      "iou": 0.8577883569699414,
+      "latency_ms": 3.809587371998873,
+      "fps": 262.4956202212799,
+      "category": "baseline"
+    }
+  ]
+}
