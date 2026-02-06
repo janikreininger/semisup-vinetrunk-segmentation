@@ -16,6 +16,20 @@ This work is based on the methodology presented in:
 
 Structure for all datasets used and generated throughout the project. Due to high storage requirements, datasets are not included in this repository as they exceed GitHub size limitations.
 
+## 📦 Datasets and Model Weights
+
+All datasets, model weights, and example videos are provided via **Zenodo** (excluded from GitHub due to file size):
+
+**🔗 Download Link:** [https://doi.org/10.5281/zenodo.18504428](https://doi.org/10.5281/zenodo.18504428)
+
+### After Download:
+1. Download the Zenodo archive
+2. Extract the contents
+3. Place the files in the corresponding folders:
+   - Model weights → `vine_pipeline/models/`, `segmentation_models/SegmentationModels/checkpoints/`, etc.
+   - Datasets → `datasets/`
+   - Example videos → `vine_pipeline/dataset/videos/`
+
 ### 📁 `yolo_detection/`
 
 YOLOv11-based object detection for vine trunk localization in vineyard images.
